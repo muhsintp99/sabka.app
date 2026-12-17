@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/safety-tips/layout,_N_T_/safety-tips/page,_N_T_/safety-tips"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/f3c0ee1b05ad047c18175ac26d477030919b9557628e19128ed4ffee76cb9c83/$/safety-tips",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/safety-tips/page"
+    },
+    "isFallback": false
+  }
+}

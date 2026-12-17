@@ -1,0 +1,21 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/contact/page": "/contact",
+  "/candidate/page": "/candidate",
+  "/cv-builder/page": "/cv-builder",
+  "/help/page": "/help",
+  "/download/page": "/download",
+  "/jobs/page": "/jobs",
+  "/login/page": "/login",
+  "/jobs/[id]/page": "/jobs/[id]",
+  "/page": "/",
+  "/notifications/page": "/notifications",
+  "/refund-policy/page": "/refund-policy",
+  "/safety-tips/page": "/safety-tips",
+  "/interview-tips/page": "/interview-tips",
+  "/privacy-policy/page": "/privacy-policy",
+  "/support/page": "/support",
+  "/employer/page": "/employer",
+  "/terms/page": "/terms"
+}

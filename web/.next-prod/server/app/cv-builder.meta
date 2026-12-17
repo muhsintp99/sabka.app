@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/cv-builder/layout,_N_T_/cv-builder/page,_N_T_/cv-builder"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/5db64f76fb83752749f8ba8f37a1533eb76b8c137780d2854e5a8182f4c7dc93/$/cv-builder",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/cv-builder/page"
+    },
+    "isFallback": false
+  }
+}

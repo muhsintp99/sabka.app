@@ -1,0 +1,21 @@
+cd e:\sabka.app\ai-service; .\.venv\Scripts\python.exe -m uvicorn app.main:app --port 4041
+
+cd e:\sabka.app\backend; node dist/main
+
+cd e:\sabka.app\admin; npm run dev
+
+cd e:\sabka.app\web; npm run dev
+
+
+Start-Sleep -Seconds 6
+$ai = Invoke-RestMethod -Uri "http://127.0.0.1:4041/health"
+Write-Output ("AI Service (4041): status={0} version={1}" -f $ai.status, $ai.version)
+
+$be = Invoke-RestMethod -Uri "http://localhost:4040/api/health"
+Write-Output ("Backend API (4040): status={0} dbTables={1} aiConnected={2}" -f $be.status, $be.database.tableCount, $be.aiService.connected)
+
+$adm = Invoke-WebRequest -Uri "http://localhost:4042/" -UseBasicParsing -TimeoutSec 20
+Write-Output ("Admin Panel (4042): HTTP {0}" -f $adm.StatusCode)
+
+$web = Invoke-WebRequest -Uri "http://localhost:4043/" -UseBasicParsing -TimeoutSec 45
+Write-Output ("Web Portal (4043): HTTP {0}" -f $web.StatusCode)

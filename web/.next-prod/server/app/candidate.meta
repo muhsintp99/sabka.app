@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/candidate/layout,_N_T_/candidate/page,_N_T_/candidate"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/e50c6871d80b575732df33b78027690dc7eb15c60914a13d40c6942c9f49e332/$/candidate",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/candidate/page"
+    },
+    "isFallback": false
+  }
+}

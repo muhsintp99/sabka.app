@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/interview-tips/layout,_N_T_/interview-tips/page,_N_T_/interview-tips"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/22efd5e3caf7fee72f101aeaf9bd2d382d009b6d5a504e1f4d4195a1cc1d5979/$/interview-tips",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/interview-tips/page"
+    },
+    "isFallback": false
+  }
+}

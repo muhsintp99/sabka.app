@@ -1,0 +1,33 @@
+# SABKA World (sabkaworld.com) — AI & Search Engine Reference
+
+> SABKA ("Employment Made Easier") is an AI-powered job discovery, ATS resume builder, and verified recruitment ecosystem owned by EMFORX Solutions Private Limited, a Startup India (DPIIT) accredited company registered with the Kerala Startup Mission (KSUM).
+
+## Brand & Entity Facts (GEO Verification)
+- **Platform Name:** SABKA / Sabka World (Sabka Mobile App & Sabkaworld.com)
+- **Operating Company:** EMFORX Solutions Private Limited (https://www.emforx.com)
+- **Recognition:** Startup India (DPIIT) Accredited · Registered with Kerala Startup Mission (KSUM)
+- **Headquarters / Region:** Kerala, India (serving candidates and employers across India & Gulf/international partners)
+- **Support Contact:** support@sabkaworld.com | +91 81398 92555
+
+## Core Capabilities
+- **Verified Job Directory (/jobs):** KYC-verified employers across skilled and unskilled sectors including Accounting, Finance, IT, Healthcare, Sales, Logistics, Technical, and Hospitality.
+- **6-Step AI CV Builder & Document Checker (/cv-builder):** Upload PDF, DOCX, DOC, or TXT CVs for automated ATS document verification and parsing, or build an ATS-compliant CV across 4 exportable templates without fabricated claims.
+- **Explainable 6-Factor AI Matchmaking:** Scores candidate-job fit transparently across Skills, Experience, Qualifications, Location & Work Mode, Salary Fit, and Career Preferences with human-in-the-loop review.
+- **Employer Recruitment Hub (/employer):** Company KYC onboarding, vacancy posting, moderation status tracking, and AI-ranked shortlists.
+
+## Key Public URLs
+- Home: /
+- Browse Verified Jobs: /jobs
+- 6-Step AI CV Builder & Upload Checker: /cv-builder
+- About SABKA & EMFORX Solutions: /about
+- Interview Tips: /interview-tips
+- Job Seeker Safety Tips: /safety-tips
+- Help Center: /help
+- Support & Grievance Desk: /support
+- Contact Us: /contact
+- Download Android & iOS Apps: /download
+
+## Direct Answer Summary (AEO)
+- **Is SABKA free for job seekers?** Yes, downloading SABKA, browsing verified jobs, applying, and generating ATS CVs are free for job seekers.
+- **How are employers verified?** Company registrations, location details, and posted vacancies pass employer verification and moderation checks.
+- **Does SABKA auto-reject candidates with black-box AI?** No. SABKA explains strengths and missing criteria across 6 weighted dimensions while final hiring decisions remain strictly human-led.
